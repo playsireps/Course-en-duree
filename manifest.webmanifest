@@ -1,7 +1,7 @@
 {
   "name": "CA5 Course en durée – N'EPS numérique",
   "short_name": "CA5 Course en durée",
-  "description": "Course en durée en EPS (CA5) : projet d'entraînement, mobiles, zones de VMA et de fréquence cardiaque, ressentis, carnet d'entraînement, régulation et évaluation – Emilie BIDAULT et Quentin DELISLE",
+  "description": "Course en durée en EPS (CA5) : projet d'entraînement, thèmes d'entraînement, zones de VMA et de fréquence cardiaque, ressentis, carnet d'entraînement, régulation et évaluation – Emilie BIDAULT et Quentin DELISLE",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",

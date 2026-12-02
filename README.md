@@ -1,13 +1,25 @@
 # CA5 Course en durée – N'EPS numérique
 
+Version 2.0 (2 décembre 2026) : l'application repart du code du Demi-fond 6.0.1 et garde tout ce qui est propre au CA5.
+- **Harmonisation avec le Demi-fond 6.0.1** : « Leçon du jour », écran « À propos » (touchez le numéro de version ou « ⓘ Aide et À propos »), signature « E. BIDAULT · Q. DELISLE », code personnel demandé au premier accès avec le pavé numérique, date de la dernière sauvegarde et rappel, fenêtres corrigées pour les anciens iPad.
+- **Menu enseignant en 7 parties** : 1 Élèves et projets, 2 Contexte d'enseignement, 3 Piliers & maîtrise, 4 Leçon du jour, 5 Tests VMA, 6 Résultats et bilans, 7 Tablettes élèves. Les jeux sont masqués tant qu'ils ne sont pas adaptés au CA5.
+- **Contenus d'enseignement** « Je + verbe d'action + pour + enjeu » pour chaque pilier, avec des exemples CA5 ; affiches A4 à plastifier et texte pour le cahier de texte dans la Séquence.
+- **Leçon du jour** : mode 🎯 Animer, tuiles avec +1 tour et +1 plot, menu 👁 Compteurs, panneau chrono réductible.
+- **Élèves** : accueil en trois temps (Avant, Pendant, Après), « Ce que j'apprends aujourd'hui » avec lecture à voix haute, bouton Aa.
+- **Partage** d'une classe avec un collègue (fichier) et fusion ; tutoriel d'installation ; avertissement de mise à jour (`version.json`).
+- **Apparence** « Clair et sportif » et fort contraste « Terrain » (bouton ◐).
+- **Gardé du CA5** : thèmes d'entraînement et allure selon le thème, ressentis et échelle de Borg, FC de repos et FC max (formule au choix, FC max mesurée), Ruffier-Dickson, épreuves Entretien 20 min, Forme 1500 m et Sportif 400 m, modèles de course, piliers du carnet de Saumur, grilles CA5 (GT, Pro, CAP), carnet d'entraînement, bilans et régulation.
+
+**Publier une mise à jour** : déposez tous les fichiers du dossier, y compris `version.json`. Le numéro inscrit dans `version.json` doit être celui de la nouvelle version : c'est lui que les tablettes comparent à leur version installée. Changez aussi `VERSION` dans `sw.js`.
+
 PWA de course en durée en EPS (champ d'apprentissage 5 : « Réaliser et orienter son activité physique pour développer ses ressources et s'entretenir »).
-Emilie BIDAULT et Quentin DELISLE. L'application reprend tout le modèle « CA1 Demi-fond – N'EPS numérique » et y ajoute les données propres au CA5.
+Emilie BIDAULT et Quentin DELISLE. L'application reprend le modèle « CA1 Demi-fond – N'EPS numérique » (version 6.0.1) et y ajoute les données propres au CA5.
 
 **Fonctions reprises de Demi-fond :**
 - chrono, saisie des plots, contrats d'allure, VMA ;
 - barème et pénalités (marche, arrêt, changement de rythme) ;
 - piste en anneau ou couloir aller-retour ;
-- tests VMA, jeux, piliers ;
+- tests VMA (demi-Cooper en tours + plots ou au plot d'arrêt, VAMEVAL, Luc Léger avec bande son et équivalences, Gacon), piliers ;
 - synthèse, historique, fiches PDF.
 
 **Ajouts CA5 :**
@@ -49,9 +61,9 @@ Ce qui est propre au CA5 est indiqué en **gras**.
    - séquence.
 2. **Piliers & maîtrise** (échauffement, respiration, placement, engagement, allure, passages aux balises, entraînement adapté au thème, récupération ; analyse, bilan et coopération en option) : positionner, auto et co-évaluation, comparaison élèves / enseignant, suivi, **❤️ FC & ressentis** (grille par période), **🔍 bilans & régulation** (charge, conseil, décision de l'élève), évaluation de fin de cycle **avec les référentiels CA5**.
 3. **Projet de course** : contrats des élèves, **🎯 thème d'entraînement de chaque élève** (allure, plots/min, FC cible, objectif), projet de l'élève, calculateur d'allure, table % VMA. Le contrat par défaut de l'élève devient l'allure de son thème (option désactivable).
-4. **Entraînement du jour** : chrono, tuiles (+1 plot, soucoupe, marche / arrêt / rythme), **❤️ FC et 💬 ressenti sur chaque tuile**.
-5. **Tests VMA** : demi-Cooper, VAMEVAL, Luc Léger, Gacon 45/15, **❤️ FC de repos, FC max et Ruffier-Dickson**.
-6. **Jeux** : Zombie Frac', Gare aux loups, Run Express, Kart'Endurance (inchangés, à adapter).
+4. **Leçon du jour** : chrono, mode 🎯 Animer, tuiles (+1 tour, +1 plot, soucoupe en option, pénalités), **❤️ FC et 💬 ressenti sur chaque tuile**.
+5. **Tests VMA** : demi-Cooper, VAMEVAL, Luc Léger, Gacon 45/15 (date de naissance, FC de repos, FC max et Ruffier-Dickson se saisissent dans Classes & élèves).
+6. **Jeux** : Zombie Frac', Gare aux loups, Run Express, Kart'Endurance — masqués dans le menu tant qu'ils ne sont pas adaptés au CA5.
 7. **Résultats et bilans** : synthèse, toutes les courses, historique, **📓 carnet d'entraînement** (graphiques allure, FC, charge, ressenti ; vue de la classe ; carnets PDF), fiches PDF, CSV, sauvegarde, code.
 8. **Tablettes élèves** : QR de la séance (classe ou équipe) et récupération des saisies. Les thèmes, FC, ressentis et bilans circulent avec les plots.
 
@@ -98,7 +110,7 @@ Les descripteurs des degrés sont des propositions. Dans les intitulés officiel
 - **Luc Léger** : protocole test 6e ou Léger 1988, bips calés sur l'horloge audio, annonce vocale du palier, import de la bande son officielle, tableau d'équivalences (navettes, distance, VO2max, demi-Cooper).
 
 ## Mise à jour
-Remplacez les fichiers, puis changez `VERSION` dans `sw.js` (par exemple `course-duree-v7`). Les données sont conservées.
+Remplacez les fichiers, puis changez `VERSION` dans `sw.js` (par exemple `course-duree-v21`) et le numéro dans `version.json`. Les données sont conservées.
 
 ## Crédits
 Certaines idées pédagogiques (tests VMA, Bats tes perfs, fractionnés, course d'équipe, pelotons et jokers) s'inspirent de l'application « Demi-fond N'EPS » de Quentin Delisle.
