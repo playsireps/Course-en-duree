@@ -1,5 +1,13 @@
 # CA5 Course en durée – N'EPS numérique
 
+Version 2.1 (3 décembre 2026) :
+- **Aller-retours d'une minute** (réglage de chaque course) : la distance de chaque élève dépend de sa VMA et du % de la série. Deux dispositions : ligne de demi-tour commune (chaque élève part de son plot) ou départ commun (chaque élève fait demi-tour à sa balise), dans le couloir ou sur la ligne droite de la piste. Les plots des élèves s'affichent sur le schéma ; départ en un seul groupe, bip au demi-tour et au retour.
+- **Passages à la balise** (au choix pour chaque course) : sur les tuiles et la liste, ⏩ en avance, ⏪ en retard, 🛑 arrêt à la place du comptage des tours et des plots. Rien de noté = passage réussi. La tuile garde la marque tout de suite, 5, 10, 15 s (par défaut) ou un temps libre jusqu'à 30 s. Pénalités obligatoires réglables dans Barème & pénalités. Arrêt ajouté aux pénalités des autres courses.
+- **Mode Animer** : pas de zoom ni de dézoom, tailles figées.
+- **Demi-Cooper en paysage** : tuiles sur trois colonnes sans débordement, temps du test sur le panneau chrono.
+- **Carnet de séance de l'élève** : FC de repos, FC après l'échauffement, FCE visée calculée (Karvonen, % réglés par thème) ; pour chaque série (ou la course) : passages à la balise, FCE, réussite en deux couleurs (balise et FCE), ressentis, analyse et justification ; en fin de cours : « j'ai aimé ce thème », ce que j'ai appris, ce que je veux améliorer. Bilan par série, par course ou en fin de cours, au fil de la leçon ou tout à la fin ; aide à la rédaction réglable (phrases à compléter, débuts de phrases, sans aide). Vue enseignant : Piliers & maîtrise → 📓 Carnets de séance.
+- « Période » devient « série » dans toute l'application (S1, S2…).
+
 Version 2.0 (2 décembre 2026) : l'application repart du code du Demi-fond 6.0.1 et garde tout ce qui est propre au CA5.
 - **Harmonisation avec le Demi-fond 6.0.1** : « Leçon du jour », écran « À propos » (touchez le numéro de version ou « ⓘ Aide et À propos »), signature « E. BIDAULT · Q. DELISLE », code personnel demandé au premier accès avec le pavé numérique, date de la dernière sauvegarde et rappel, fenêtres corrigées pour les anciens iPad.
 - **Menu enseignant en 7 parties** : 1 Élèves et projets, 2 Contexte d'enseignement, 3 Piliers & maîtrise, 4 Leçon du jour, 5 Tests VMA, 6 Résultats et bilans, 7 Tablettes élèves. Les jeux sont masqués tant qu'ils ne sont pas adaptés au CA5.
@@ -110,7 +118,7 @@ Les descripteurs des degrés sont des propositions. Dans les intitulés officiel
 - **Luc Léger** : protocole test 6e ou Léger 1988, bips calés sur l'horloge audio, annonce vocale du palier, import de la bande son officielle, tableau d'équivalences (navettes, distance, VO2max, demi-Cooper).
 
 ## Mise à jour
-Remplacez les fichiers, puis changez `VERSION` dans `sw.js` (par exemple `course-duree-v21`) et le numéro dans `version.json`. Les données sont conservées.
+Remplacez les fichiers, puis changez `VERSION` dans `sw.js` (par exemple `course-duree-v22`) et le numéro dans `version.json`. Les données sont conservées.
 
 ## Crédits
 Certaines idées pédagogiques (tests VMA, Bats tes perfs, fractionnés, course d'équipe, pelotons et jokers) s'inspirent de l'application « Demi-fond N'EPS » de Quentin Delisle.
